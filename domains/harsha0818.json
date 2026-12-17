@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "harsha0818",
+    "email": "harshareddy110818@gmail.com"
+  },
+  "records": {
+    "CNAME": {
+      "host": "@",
+      "value": "harsha0818.github.io"
+    }
+  }
+}
